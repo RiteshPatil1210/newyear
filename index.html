@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080910">
+  <meta name="description" content="MIDNIGHT MEMORIES — A Little World Made for You.">
+  <title>MIDNIGHT MEMORIES — A Little World Made for You ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="loader" id="loader"><div class="loader-mark">S<span>·</span>R</div><p>Gathering our little universe</p><div class="loader-line"><i></i></div></div>
+  <div class="progress" id="progress"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+  <nav class="nav" id="nav" aria-label="Main navigation">
+    <a class="brand" href="#home">S<span>·</span>R</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span></button>
+    <div class="nav-links" id="navLinks">
+      <a href="#memories">Memories</a><a href="#story">Our story</a><a href="#movie">Our movie</a><a href="#letter">A letter</a>
+    </div>
+    <button class="music-btn" id="musicToggle" aria-label="Play background music"><span class="music-icon">♫</span><span class="music-label">Sound off</span></button>
+  </nav>
+
+  <main>
+    <section class="intro" id="intro">
+      <canvas id="starCanvas" aria-hidden="true"></canvas>
+      <div class="intro-moon"></div>
+      <div class="intro-copy">
+        <p class="eyebrow reveal">A NOTE FROM MY HEART</p>
+        <h1 class="intro-line">Some people make ordinary moments <em>unforgettable...</em></h1>
+        <p class="intro-second">And there's someone I want to thank for making my year special.</p>
+        <button class="primary-btn" id="openSurprise">Open your surprise <span>♥</span></button>
+      </div>
+      <div class="intro-bottom">A LITTLE WORLD, MADE JUST FOR YOU <span>✦</span> 2027</div>
+    </section>
+
+    <section class="hero section" id="home">
+      <div class="hero-glow"></div><div class="hero-moon"></div>
+      <div class="hero-content">
+        <p class="eyebrow">TO MY FAVOURITE PERSON</p>
+        <p class="hero-pre">The next chapter begins in</p>
+        <div class="year" aria-label="2027"><span>2</span><span>0</span><span>2</span><span>7</span></div>
+        <h1>Happy New Year <i>2027</i><span class="rose"> ♥</span></h1>
+        <p class="hero-sub">365 new days, but my favourite part of every year<br class="desktop"> will always be you.</p>
+        <a class="scroll-cue" href="#memories"><span>SCROLL TO OUR LITTLE UNIVERSE</span><i></i></a>
+      </div>
+      <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+    </section>
+
+    <section class="section memories-section" id="memories">
+      <div class="section-heading"><p class="eyebrow">CHAPTER ONE · THE LITTLE THINGS</p><h2>Our memory <em>lane.</em></h2><p>Some moments deserve a place where time can't touch them.</p></div>
+      <div class="photo-grid" id="photoGrid"></div>
+      <p class="tiny-note">Tap a photograph to pause inside that moment. <span>✦</span></p>
+    </section>
+
+    <section class="section story-section" id="story">
+      <div class="section-heading"><p class="eyebrow">CHAPTER TWO · HOW IT ALL FEELS</p><h2>A story still <em>unfolding.</em></h2><p>Not every beautiful story needs perfect words. Just real moments.</p></div>
+      <div class="timeline" id="timeline"></div>
+    </section>
+
+    <section class="movie-section section" id="movie">
+      <div class="movie-heading"><p class="eyebrow">CHAPTER THREE · OUR LITTLE FILM</p><h2>Every picture has a story.<br><em>This one has ours.</em></h2><p>A few seconds of video. A thousand feelings.</p></div>
+      <div class="video-shell">
+        <video id="memoryVideo" playsinline preload="metadata" poster="assets/images/video-poster.jpg">
+          <source id="videoSource" src="assets/videos/memories.mp4" type="video/mp4">
+          Your browser does not support HTML video.
+        </video>
+        <div class="video-cover" id="videoCover"><div class="video-cover-text"><span class="play-disc">▶</span><small>PRESS PLAY WHEN YOU'RE READY</small></div></div>
+        <div class="video-controls"><button id="videoPlay" aria-label="Play video">▶</button><span id="videoStatus">OUR MOVIE · 00:00</span><button id="videoFullscreen" aria-label="Fullscreen">⛶</button></div>
+      </div>
+      <p class="video-hint">Your film belongs at <code>assets/videos/memories.mp4</code>.</p>
+    </section>
+
+    <section class="letter-section section" id="letter">
+      <div class="section-heading"><p class="eyebrow">CHAPTER FOUR · A FEW WORDS</p><h2>A letter, <em>just for you.</em></h2><p>There's something I've wanted to tell you...</p></div>
+      <button class="envelope-wrap" id="envelope" aria-label="Open your letter">
+        <div class="envelope">
+          <div class="letter-paper"><span class="letter-to">To my favourite person,</span><p id="typedLetter"></p><span class="letter-sign">With all my heart <b>♥</b></span></div>
+          <div class="envelope-flap"></div><div class="envelope-front"></div><div class="wax-seal">M</div>
+        </div>
+        <span class="envelope-caption" id="envelopeCaption">OPEN THE LETTER</span>
+      </button>
+    </section>
+
+    <section class="section little-things" id="littleThings">
+      <div class="section-heading"><p class="eyebrow">CHAPTER FIVE · THE DETAILS</p><h2>Little things I <em>love.</em></h2><p>Tap each one. The smallest things often mean the most.</p></div>
+      <div class="things-grid" id="thingsGrid"></div>
+    </section>
+
+    <section class="final-section section" id="final">
+      <div class="final-stars"></div><div class="final-moon"></div>
+      <div class="final-content">
+        <p class="eyebrow">ONE LAST THING</p>
+        <h2>If I could make one wish<br>for <em>2027...</em></h2>
+        <p class="wish" id="wish">It would be to make another 365 beautiful memories with you.</p>
+        <h3>Happy New Year,<br><em>My Favourite Person</em> <span>♥</span></h3>
+        <button class="ghost-btn" id="secretButton">A little secret <span>✦</span></button>
+        <p class="secret-message" id="secretMessage" aria-live="polite">No matter how many pages the year has, I hope we find a thousand little reasons to smile. ❤️</p>
+      </div>
+      <div class="fireworks" id="fireworks" aria-hidden="true"></div>
+      <footer>MADE WITH LOVE · MIDNIGHT MEMORIES · 2027</footer>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true"><button class="lightbox-close" id="lightboxClose" aria-label="Close photo">×</button><button class="lightbox-prev" id="lightboxPrev" aria-label="Previous photo">‹</button><figure><img id="lightboxImage" alt=""><figcaption><strong id="lightboxTitle"></strong><span id="lightboxDate"></span></figcaption></figure><button class="lightbox-next" id="lightboxNext" aria-label="Next photo">›</button></div>
+  <audio id="backgroundMusic" loop preload="none"><source id="musicSource" src="assets/music/background.mp3" type="audio/mpeg"></audio>
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>

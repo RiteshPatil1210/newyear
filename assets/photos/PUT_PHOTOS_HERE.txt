@@ -1,0 +1,1 @@
+Place photo-01.jpg through photo-06.jpg here, or update CUSTOM.photos in script.js.
